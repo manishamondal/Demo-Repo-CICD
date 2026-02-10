@@ -1,1 +1,1 @@
-public class AccountService { public static void run() {} }
+public class AccountService { public static void run(myfirstclass) {} }
